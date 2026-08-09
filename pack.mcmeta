@@ -1,0 +1,19 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "supported_formats": [15, 88],
+    "min_format": 15,
+    "max_format": 88,
+    "description": [
+      "",
+      {
+        "text": "Fresh Horse Animations x Glowing 3D Armor!\n",
+        "color": "#4ebcff",
+        "bold": true
+      },
+      {
+        "text": "v1.0 | By Tixul"
+      }
+    ]
+  }
+}
