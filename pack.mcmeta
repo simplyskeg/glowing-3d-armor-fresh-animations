@@ -1,9 +1,9 @@
 {
   "pack": {
     "pack_format": 15,
-    "supported_formats": [15, 88],
+    "supported_formats": [15, 128],
     "min_format": 15,
-    "max_format": 88,
+    "max_format": 128,
     "description": [
       "",
       {
